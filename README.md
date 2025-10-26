@@ -1,35 +1,35 @@
-YouTube Frontend Clone
-A complete frontend clone of YouTube built using HTML, CSS, and JavaScript. This project replicates the core visual and interactive features of YouTube, including homepage layout, video playback page, sidebar navigation, and responsive design.
+<h1>YouTube Frontend Clone</h1>
 
-Preview
-html
-<img src="assests/imgs/preview.png" alt="YouTube Clone Preview" width="100%">
-Replace "your-image-link-here" with the actual path or URL of your preview image.
+<p>A complete frontend clone of YouTube built using <strong>HTML</strong>, <strong>CSS</strong>, and <strong>JavaScript</strong>. This project replicates the core visual and interactive features of YouTube, including homepage layout, video playback page, sidebar navigation, and responsive design.</p>
 
-Features
-Homepage layout with video thumbnails and channel info
+<h2>Preview</h2>
 
-Video playback page with recommended videos
+<img src="assets/imgs/preview.png" alt="YouTube Clone Preview" width="100%">
 
-Sidebar navigation with categories
+<h2>Features</h2>
 
-Search bar with placeholder and styling
+<ul>
+  <li>Homepage layout with video thumbnails and channel info</li>
+  <li>Video playback page with recommended videos</li>
+  <li>Sidebar navigation with categories</li>
+  <li>Search bar with placeholder and styling</li>
+  <li>Responsive design for mobile and desktop</li>
+  <li>Header with logo, search, and profile section</li>
+  <li>Clean and organized code structure</li>
+</ul>
 
-Responsive design for mobile and desktop
+<h2>Technologies Used</h2>
 
-Header with logo, search, and profile section
+<ul>
+  <li>HTML5 for structure</li>
+  <li>CSS3 for styling and layout</li>
+  <li>JavaScript for interactivity</li>
+</ul>
 
-Clean and organized code structure
+<h2>How to Run</h2>
 
-Technologies Used
-HTML5 for structure
+<p>Download the project and open <code>index.html</code> in your browser.</p>
 
-CSS3 for styling and layout
+<h2>License</h2>
 
-JavaScript for interactivity
-
-How to Run
-Download the project and open index.html in your browser.
-
-License
-This project is for educational and portfolio purposes only. It is not affiliated with or endorsed by YouTube.
+<p>This project is for educational and portfolio purposes only. It is not affiliated with or endorsed by YouTube.</p>
