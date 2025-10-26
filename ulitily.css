@@ -1,0 +1,41 @@
+.flex{
+    display: flex;
+}
+.justy{
+    justify-content: center;
+}
+
+.align{
+    align-items: center;
+}
+
+.invert{
+    filter: invert(0);
+}
+
+.gap{
+    gap: 1.4rem;
+}
+
+.dir-column{
+    flex-direction: column;
+}
+
+.element-gap{
+    gap: 1.2rem;
+}
+
+
+.hover:hover{
+    height: 3rem;
+    width: 100%;
+    cursor: pointer;
+    background-color: #484643;
+    border-radius: 12px;
+}
+
+.swiper-btn{
+    display: flex;
+    position: absolute;
+    top: 22px;
+}
