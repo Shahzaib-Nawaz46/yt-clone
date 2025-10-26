@@ -4,7 +4,7 @@
 
 <h2>Preview</h2>
 
-<img src="assets/imgs/preview.png" alt="YouTube Clone Preview" width="100%">
+<img src="assests/imgs/preview.png" alt="YouTube Clone Preview" width="100%">
 
 <h2>Features</h2>
 
